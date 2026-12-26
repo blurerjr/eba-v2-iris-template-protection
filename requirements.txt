@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+opencv-python-headless
+scikit-image
+scikit-learn
+pillow
+mpmath
+sp80022suite
