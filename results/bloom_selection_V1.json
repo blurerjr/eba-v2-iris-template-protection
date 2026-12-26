@@ -1,0 +1,313 @@
+{
+ "dataset": "CASIA-IrisV1 (local templates; unprotected EER 0.006944, Kaggle run 0.006937)",
+ "unprotected_eer": 0.006944444444444432,
+ "grid": [
+  {
+   "layout": "A: 10 consecutive rows (0-9), one phase component per code",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.06323915426329754
+  },
+  {
+   "layout": "A: 10 consecutive rows (0-9), one phase component per code",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.06019239644629055
+  },
+  {
+   "layout": "A: 10 consecutive rows (0-9), one phase component per code",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.05632355486327448
+  },
+  {
+   "layout": "A: 10 consecutive rows (0-9), one phase component per code",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.07329165224414448
+  },
+  {
+   "layout": "A: 10 consecutive rows (0-9), one phase component per code",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.08711563978308526
+  },
+  {
+   "layout": "B: as A, rows 0-9 and 10-19",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.04852097034729436
+  },
+  {
+   "layout": "B: as A, rows 0-9 and 10-19",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.04938632167993538
+  },
+  {
+   "layout": "B: as A, rows 0-9 and 10-19",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.05092592592592593
+  },
+  {
+   "layout": "B: as A, rows 0-9 and 10-19",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.05769369447328948
+  },
+  {
+   "layout": "B: as A, rows 0-9 and 10-19",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.0794753086419753
+  },
+  {
+   "layout": "C: 5 consecutive rows, both components",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.05011105342102224
+  },
+  {
+   "layout": "C: 5 consecutive rows, both components",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.04552469135802471
+  },
+  {
+   "layout": "C: 5 consecutive rows, both components",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.04629269066574362
+  },
+  {
+   "layout": "C: 5 consecutive rows, both components",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.06314901349948077
+  },
+  {
+   "layout": "C: 5 consecutive rows, both components",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.0748456790123457
+  },
+  {
+   "layout": "D: as C, rows 0-19",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.043985087112034166
+  },
+  {
+   "layout": "D: as C, rows 0-19",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.040123456790123434
+  },
+  {
+   "layout": "D: as C, rows 0-19",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.04412210107303567
+  },
+  {
+   "layout": "D: as C, rows 0-19",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.04783590054228683
+  },
+  {
+   "layout": "D: as C, rows 0-19",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.06027172031844931
+  },
+  {
+   "layout": "E: even rows 0-18, one component",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.07434449636552443
+  },
+  {
+   "layout": "E: even rows 0-18, one component",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.0740704684435214
+  },
+  {
+   "layout": "E: even rows 0-18, one component",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.07333131418022386
+  },
+  {
+   "layout": "E: even rows 0-18, one component",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.07870370370370372
+  },
+  {
+   "layout": "E: even rows 0-18, one component",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.08564454251759547
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.04784311180339217
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 4,
+   "overlap": true,
+   "eer": 0.04249596169378102
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.036103178723895235
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 6,
+   "overlap": true,
+   "eer": 0.031621379946925106
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.03302397023191415
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 8,
+   "overlap": true,
+   "eer": 0.030085381331487235
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.03255523826006694
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 12,
+   "overlap": true,
+   "eer": 0.03317901234567901
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.04475308641975308
+  },
+  {
+   "layout": "F: alternate rows 0-9, both components",
+   "block_width": 16,
+   "overlap": true,
+   "eer": 0.041663061036113974
+  },
+  {
+   "layout": "G: 4 consecutive rows, both components (8-bit words)",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.043354101765316705
+  },
+  {
+   "layout": "G: 4 consecutive rows, both components (8-bit words)",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.03950689396561671
+  },
+  {
+   "layout": "G: 4 consecutive rows, both components (8-bit words)",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.04552469135802471
+  },
+  {
+   "layout": "G: 4 consecutive rows, both components (8-bit words)",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.05937391831083419
+  },
+  {
+   "layout": "G: 4 consecutive rows, both components (8-bit words)",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.0795366043613707
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 4,
+   "overlap": false,
+   "eer": 0.0370442482981424
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 4,
+   "overlap": true,
+   "eer": 0.03781224760586131
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 6,
+   "overlap": false,
+   "eer": 0.03240380177685476
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 6,
+   "overlap": true,
+   "eer": 0.026238173531787243
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 8,
+   "overlap": false,
+   "eer": 0.02623456790123457
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 8,
+   "overlap": true,
+   "eer": 0.02392335871697245
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 12,
+   "overlap": false,
+   "eer": 0.030817324333679487
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 12,
+   "overlap": true,
+   "eer": 0.02700977847005882
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 16,
+   "overlap": false,
+   "eer": 0.03626182646821276
+  },
+  {
+   "layout": "H: alternate rows 0-19, both components",
+   "block_width": 16,
+   "overlap": true,
+   "eer": 0.03472222222222222
+  }
+ ],
+ "chosen_eer": 0.02392335871697245,
+ "rathgeb_like_eer": 0.05632355486327448,
+ "nomask_eer": 0.05864197530864199,
+ "nomask_count_dsys": 0.25516932780272206,
+ "dummy_eer": 0.3125,
+ "dummy_count_dsys": 0.23867694691695407,
+ "skip_count_dsys": 0.2862475001880916
+}

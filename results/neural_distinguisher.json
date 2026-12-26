@@ -1,0 +1,92 @@
+[
+ {
+  "cipher": "EBA-v2",
+  "rounds": 1,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 1.0,
+  "p_value": 0.0,
+  "epochs": 6,
+  "seconds": 56.63559412956238
+ },
+ {
+  "cipher": "EBA-v2",
+  "rounds": 2,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 1.0,
+  "p_value": 0.0,
+  "epochs": 6,
+  "seconds": 57.220396518707275
+ },
+ {
+  "cipher": "EBA-v2",
+  "rounds": 3,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 0.89801,
+  "p_value": 0.0,
+  "epochs": 17,
+  "seconds": 73.55800795555115
+ },
+ {
+  "cipher": "EBA-v2",
+  "rounds": 4,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 0.50058,
+  "p_value": 0.35805533536343404,
+  "epochs": 6,
+  "seconds": 48.72077465057373
+ },
+ {
+  "cipher": "EBA-v2",
+  "rounds": 5,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 0.5014,
+  "p_value": 0.18881397394467497,
+  "epochs": 14,
+  "seconds": 90.97369432449341
+ },
+ {
+  "cipher": "Blowfish",
+  "rounds": 1,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 1.0,
+  "p_value": 0.0,
+  "epochs": 6,
+  "seconds": 76.87442064285278
+ },
+ {
+  "cipher": "Blowfish",
+  "rounds": 2,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 0.99998,
+  "p_value": 0.0,
+  "epochs": 6,
+  "seconds": 43.05364441871643
+ },
+ {
+  "cipher": "Blowfish",
+  "rounds": 3,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 0.49911,
+  "p_value": 0.714319213985584,
+  "epochs": 9,
+  "seconds": 42.05921459197998
+ },
+ {
+  "cipher": "Blowfish",
+  "rounds": 4,
+  "train": 200000,
+  "test": 100000,
+  "accuracy": 0.50132,
+  "p_value": 0.20279513195976565,
+  "epochs": 9,
+  "seconds": 46.59818506240845
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "EBA-v2": {
+  "keys": 400000,
+  "weak_keys": 30,
+  "observed_rate": 7.5e-05,
+  "expected_rate": 6.079673767089844e-05,
+  "expected_count": 24.318695068359375,
+  "log2_expected": -14.005646563141141
+ },
+ "Blowfish": {
+  "keys": 400000,
+  "weak_keys": 9,
+  "observed_rate": 2.25e-05,
+  "expected_rate": 3.039836883544922e-05,
+  "expected_count": 12.159347534179688,
+  "log2_expected": -15.005646563141141
+ }
+}

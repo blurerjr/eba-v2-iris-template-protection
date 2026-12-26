@@ -1,0 +1,55 @@
+{
+ "data_type": "Key avalanche",
+ "seed_offset": 500000,
+ "results": {
+  "EBA-v2": {
+   "sequences": 300,
+   "passed": 187,
+   "total": 188,
+   "share_p_ge_001": 0.9903671257284977,
+   "fails": [
+    {
+     "test": "Non-overlapping templates (m=9)",
+     "column": 28,
+     "m": 300,
+     "proportion": 0.97,
+     "required": 0.9727663120603859,
+     "uniformity_p": 0.30412581641191044
+    }
+   ]
+  },
+  "Blowfish": {
+   "sequences": 300,
+   "passed": 187,
+   "total": 188,
+   "share_p_ge_001": 0.9893215845872382,
+   "fails": [
+    {
+     "test": "Non-overlapping templates (m=9)",
+     "column": 40,
+     "m": 300,
+     "proportion": 0.9666666666666667,
+     "required": 0.9727663120603859,
+     "uniformity_p": 0.3895665565218922
+    }
+   ]
+  },
+  "AES-128": {
+   "sequences": 300,
+   "passed": 187,
+   "total": 188,
+   "share_p_ge_001": 0.9904701159344164,
+   "fails": [
+    {
+     "test": "Random excursions",
+     "column": 162,
+     "m": 181,
+     "proportion": 0.9558011049723757,
+     "required": 0.9678129498722754,
+     "uniformity_p": 0.7159260214217016
+    }
+   ]
+  }
+ },
+ "seconds": 665.8806331157684
+}

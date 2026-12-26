@@ -1,0 +1,147 @@
+{
+ "AES-128": {
+  "CTR keystream": {
+   "expected_failures": 0.8359974298740047,
+   "m_min": 176,
+   "m_max": 300
+  },
+  "Plaintext avalanche": {
+   "expected_failures": 0.8960411689064085,
+   "m_min": 185,
+   "m_max": 300
+  },
+  "Key avalanche": {
+   "expected_failures": 0.6970947820485243,
+   "m_min": 194,
+   "m_max": 300
+  },
+  "Low-density plaintext": {
+   "expected_failures": 0.8888833069982454,
+   "m_min": 184,
+   "m_max": 300
+  },
+  "CBC chaining": {
+   "expected_failures": 0.6944603475760627,
+   "m_min": 193,
+   "m_max": 300
+  },
+  "_total": {
+   "expected": 4.012477035403245,
+   "observed": 10,
+   "poisson_p_at_least_observed": 0.008298620494355662
+  }
+ },
+ "Blowfish": {
+  "CTR keystream": {
+   "expected_failures": 0.6893590539902459,
+   "m_min": 191,
+   "m_max": 300
+  },
+  "Plaintext avalanche": {
+   "expected_failures": 0.7111359523435974,
+   "m_min": 199,
+   "m_max": 300
+  },
+  "Key avalanche": {
+   "expected_failures": 0.9107337660160584,
+   "m_min": 187,
+   "m_max": 300
+  },
+  "Low-density plaintext": {
+   "expected_failures": 0.8421930515842933,
+   "m_min": 177,
+   "m_max": 300
+  },
+  "CBC chaining": {
+   "expected_failures": 0.8067244623347634,
+   "m_min": 171,
+   "m_max": 300
+  },
+  "_total": {
+   "expected": 3.9601462862689583,
+   "observed": 2,
+   "poisson_p_at_least_observed": 0.9054579956504513
+  }
+ },
+ "EBA-v2": {
+  "CTR keystream": {
+   "expected_failures": 0.8359974298740047,
+   "m_min": 176,
+   "m_max": 300
+  },
+  "Plaintext avalanche": {
+   "expected_failures": 0.9259360624958393,
+   "m_min": 189,
+   "m_max": 300
+  },
+  "Key avalanche": {
+   "expected_failures": 0.9259360624958393,
+   "m_min": 189,
+   "m_max": 300
+  },
+  "Low-density plaintext": {
+   "expected_failures": 0.8299170160054357,
+   "m_min": 175,
+   "m_max": 300
+  },
+  "CBC chaining": {
+   "expected_failures": 0.6893590539902459,
+   "m_min": 191,
+   "m_max": 300
+  },
+  "_total": {
+   "expected": 4.207145624861365,
+   "observed": 2,
+   "poisson_p_at_least_observed": 0.9224718190795813
+  }
+ },
+ "_all": {
+  "expected": 12.179768946533569,
+  "observed": 14,
+  "statistics": 2820
+ },
+ "re_variant_plus8_plus9_spearman": 0.8966821230575934,
+ "re_variant_pairs": 2777,
+ "aes_key_avalanche_fails": [
+  {
+   "test": "Non-overlapping templates (m=9)",
+   "column": 63,
+   "m": 300,
+   "passing": 291,
+   "needed": 292,
+   "uniformity_p": 0.5274420538759195
+  },
+  {
+   "test": "Non-overlapping templates (m=9)",
+   "column": 110,
+   "m": 300,
+   "passing": 291,
+   "needed": 292,
+   "uniformity_p": 0.20957700320084502
+  },
+  {
+   "test": "Random excursions variant",
+   "column": 176,
+   "m": 194,
+   "passing": 187,
+   "needed": 188,
+   "uniformity_p": 0.2652580144862143
+  },
+  {
+   "test": "Random excursions variant",
+   "column": 183,
+   "m": 194,
+   "passing": 187,
+   "needed": 188,
+   "uniformity_p": 0.6660739469232438
+  },
+  {
+   "test": "Random excursions variant",
+   "column": 184,
+   "m": 194,
+   "passing": 187,
+   "needed": 188,
+   "uniformity_p": 0.5698185051029323
+  }
+ ]
+}

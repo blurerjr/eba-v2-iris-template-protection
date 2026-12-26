@@ -1,0 +1,53 @@
+[
+ {
+  "dataset": "IrisInterval",
+  "B": 2,
+  "seg": 8,
+  "block": 8,
+  "stride": 8,
+  "eer": 0.03650833834004117,
+  "dprime": 2.2962280182256105,
+  "frr_at_far_1e3": 0.081868070332624,
+  "frr_at_far_1e4": 0.1333855974913204,
+  "genuine": 8929,
+  "impostor": 3471909,
+  "dsys_filters": 0.15010307531176081,
+  "dsys_count": 0.27294803711790083,
+  "set_bits_per_block": 4.216859290135152,
+  "seconds": 159.75611209869385
+ },
+ {
+  "dataset": "IrisInterval",
+  "B": 6,
+  "seg": 8,
+  "block": 8,
+  "stride": 8,
+  "eer": 0.05470458738714118,
+  "dprime": 2.017741167152936,
+  "frr_at_far_1e3": 0.11409997758350143,
+  "frr_at_far_1e4": 0.16341627437794215,
+  "genuine": 8922,
+  "impostor": 3471904,
+  "dsys_filters": 0.11973330449807894,
+  "dsys_count": 0.23041867792539208,
+  "set_bits_per_block": 3.545721232790198,
+  "seconds": 156.08802676200867
+ },
+ {
+  "dataset": "IrisInterval",
+  "B": 30,
+  "seg": 8,
+  "block": 8,
+  "stride": 8,
+  "eer": 0.17134447225515495,
+  "dprime": 1.3379848079561147,
+  "frr_at_far_1e3": 0.3722390402511492,
+  "frr_at_far_1e4": 0.5310012333221212,
+  "genuine": 8919,
+  "impostor": 3471831,
+  "dsys_filters": 0.1727182346225084,
+  "dsys_count": 0.07994429198907298,
+  "set_bits_per_block": 2.278429329291398,
+  "seconds": 91.83855080604553
+ }
+]

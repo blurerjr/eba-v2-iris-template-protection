@@ -1,0 +1,177 @@
+{
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cores": 4,
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "flags": "-O2",
+  "kernel": "6.18.55+",
+  "python": "3.13.18",
+  "aes_ni": true
+ },
+ "EBA-v2": {
+  "key_setup": {
+   "median_ns": 57283.775,
+   "q1_ns": 56984.175,
+   "q3_ns": 57917.55,
+   "reps": 1000,
+   "inner": 20
+  },
+  "template_encrypt": {
+   "median_ns": 20408.019999999997,
+   "q1_ns": 20282.84,
+   "q3_ns": 20653.395,
+   "reps": 1000,
+   "inner": 50
+  },
+  "template_decrypt": {
+   "median_ns": 19501.79,
+   "q1_ns": 19411.815000000002,
+   "q3_ns": 19697.44,
+   "reps": 1000,
+   "inner": 50
+  },
+  "template_setup_plus_encrypt": {
+   "median_ns": 77642.15,
+   "q1_ns": 77269.65,
+   "q3_ns": 78441.075,
+   "reps": 1000,
+   "inner": 10
+  },
+  "template_setup_plus_decrypt": {
+   "median_ns": 76892.15,
+   "q1_ns": 76480.375,
+   "q3_ns": 77876.925,
+   "reps": 1000,
+   "inner": 10
+  },
+  "bulk_encrypt_1MiB": {
+   "median_ns": 9021738.5,
+   "q1_ns": 8973744.25,
+   "q3_ns": 9138446.75,
+   "reps": 200,
+   "inner": 1
+  },
+  "bulk_decrypt_1MiB": {
+   "median_ns": 8613194.5,
+   "q1_ns": 8555742.0,
+   "q3_ns": 8745934.75,
+   "reps": 200,
+   "inner": 1
+  },
+  "throughput_enc_MBps": 116.2277093267556,
+  "throughput_dec_MBps": 121.74066195765114,
+  "context_bytes": 8368
+ },
+ "Blowfish": {
+  "key_setup": {
+   "median_ns": 37992.175,
+   "q1_ns": 37762.637500000004,
+   "q3_ns": 38504.0125,
+   "reps": 1000,
+   "inner": 20
+  },
+  "template_encrypt": {
+   "median_ns": 27450.89,
+   "q1_ns": 27284.765,
+   "q3_ns": 27764.4,
+   "reps": 1000,
+   "inner": 50
+  },
+  "template_decrypt": {
+   "median_ns": 23155.690000000002,
+   "q1_ns": 23031.800000000003,
+   "q3_ns": 23409.940000000002,
+   "reps": 1000,
+   "inner": 50
+  },
+  "template_setup_plus_encrypt": {
+   "median_ns": 65353.95,
+   "q1_ns": 64888.35,
+   "q3_ns": 65961.09999999999,
+   "reps": 1000,
+   "inner": 10
+  },
+  "template_setup_plus_decrypt": {
+   "median_ns": 61089.45,
+   "q1_ns": 60610.725,
+   "q3_ns": 61631.350000000006,
+   "reps": 1000,
+   "inner": 10
+  },
+  "bulk_encrypt_1MiB": {
+   "median_ns": 12225870.5,
+   "q1_ns": 12135492.75,
+   "q3_ns": 12321080.75,
+   "reps": 200,
+   "inner": 1
+  },
+  "bulk_decrypt_1MiB": {
+   "median_ns": 10257255.5,
+   "q1_ns": 10203906.25,
+   "q3_ns": 10330873.0,
+   "reps": 200,
+   "inner": 1
+  },
+  "throughput_enc_MBps": 85.7669807642736,
+  "throughput_dec_MBps": 102.22773528455053,
+  "context_bytes": 4168
+ },
+ "AES-128": {
+  "key_setup": {
+   "median_ns": 171.51,
+   "q1_ns": 169.19774999999998,
+   "q3_ns": 175.471125,
+   "reps": 1000,
+   "inner": 2000
+  },
+  "template_encrypt": {
+   "median_ns": 10812.64,
+   "q1_ns": 10751.939999999999,
+   "q3_ns": 10924.605,
+   "reps": 1000,
+   "inner": 50
+  },
+  "template_decrypt": {
+   "median_ns": 10658.68,
+   "q1_ns": 10578.005000000001,
+   "q3_ns": 10824.52,
+   "reps": 1000,
+   "inner": 50
+  },
+  "template_setup_plus_encrypt": {
+   "median_ns": 10835.0,
+   "q1_ns": 10825.7,
+   "q3_ns": 11248.574999999999,
+   "reps": 1000,
+   "inner": 10
+  },
+  "template_setup_plus_decrypt": {
+   "median_ns": 10641.849999999999,
+   "q1_ns": 10633.4,
+   "q3_ns": 11044.8,
+   "reps": 1000,
+   "inner": 10
+  },
+  "bulk_encrypt_1MiB": {
+   "median_ns": 4862236.5,
+   "q1_ns": 4824372.25,
+   "q3_ns": 4954123.0,
+   "reps": 200,
+   "inner": 1
+  },
+  "bulk_decrypt_1MiB": {
+   "median_ns": 4828924.5,
+   "q1_ns": 4784769.0,
+   "q3_ns": 4927444.25,
+   "reps": 200,
+   "inner": 1
+  },
+  "throughput_enc_MBps": 215.6571363815808,
+  "throughput_dec_MBps": 217.1448321463713,
+  "context_bytes": 352
+ },
+ "scheme": {
+  "pbkdf2_600k_ms": 967.039798,
+  "hmac_sha256_template_us": 10.445
+ }
+}

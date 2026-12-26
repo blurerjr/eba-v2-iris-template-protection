@@ -1,0 +1,95 @@
+{
+ "dataset": {
+  "name": "IrisV1",
+  "images": 756,
+  "eyes": 108,
+  "template_bits": 9600,
+  "mean_valid_fraction": 0.7959375,
+  "min_valid_fraction": 0.4085416666666667,
+  "images_below_40pct_valid": 0,
+  "median_stage_ms": [
+   879.7094924999556,
+   0.7435819999841442,
+   0.4677965000041695
+  ]
+ },
+ "matching_seconds_per_comparison": 3.694340635469321e-05,
+ "protocol": "enrol session 1 (3 images per eye), probe session 2 (4 images per eye), all probes against all enrolments",
+ "recognition": {
+  "genuine": 1296,
+  "impostor": 138672,
+  "genuine_mean": 0.3057921920694526,
+  "genuine_sd": 0.051685996018929946,
+  "impostor_mean": 0.4702926132192017,
+  "impostor_sd": 0.01416949163062878,
+  "dprime": 4.340836339881872,
+  "eer": 0.00693723318333909,
+  "eer_threshold": 0.428466,
+  "frr_at_far_1e3": 0.021604938271604923,
+  "frr_at_far_1e4": 0.054783950617283916,
+  "auc": 0.9995721457516947
+ },
+ "recognition_split": {
+  "threshold_from_first_half_of_eyes": 0.426284,
+  "tuning_eer": 0.00462962962962964,
+  "test_far": 0.0069590030281854185,
+  "test_frr": 0.012345679012345678,
+  "test_genuine": 648,
+  "test_impostor": 34344
+ },
+ "scheme": {
+  "records": 756,
+  "record_bytes": 2464,
+  "bit_exact_recovery": 756,
+  "wrong_passphrase_rejected": "100/100",
+  "tampered_record_rejected": "100/100",
+  "scores_identical_after_recovery": true,
+  "protect_ms_median": 2040.3491800002485,
+  "recover_ms_median": 2039.5369504999508,
+  "wall_seconds": 1267.471715927124,
+  "workers": 4
+ },
+ "stats_plain": {
+  "ones_fraction": 0.35810688106261024,
+  "byte_entropy_bits": 3.645969550420162,
+  "adjacent_bit_correlation": 0.3767706262440789,
+  "byte_chi2": 91498607.95287478,
+  "byte_chi2_p": 0.0
+ },
+ "stats_cipher/EBA-v2": {
+  "ones_fraction": 0.5001169808201058,
+  "byte_entropy_bits": 7.999907859918662,
+  "adjacent_bit_correlation": 9.012660025502591e-05,
+  "byte_chi2": 231.83294532627866,
+  "byte_chi2_p": 0.8482421548480552
+ },
+ "stats_cipher/Blowfish": {
+  "ones_fraction": 0.5001383377425044,
+  "byte_entropy_bits": 7.999896857155528,
+  "adjacent_bit_correlation": 0.00027198312427223026,
+  "byte_chi2": 259.2586948853616,
+  "byte_chi2_p": 0.41409493711355955
+ },
+ "stats_cipher/AES-128": {
+  "ones_fraction": 0.4999048583553792,
+  "byte_entropy_bits": 7.999904513354006,
+  "adjacent_bit_correlation": -0.00011818822632242228,
+  "byte_chi2": 240.29827160493826,
+  "byte_chi2_p": 0.7370517500302921
+ },
+ "repeated_blocks": {
+  "blocks": 113400,
+  "repeated_plaintext_blocks": 24808,
+  "repeated_cbc_ciphertext_blocks": 0
+ },
+ "renewability": {
+  "pairs": 300,
+  "mean_fraction_bits_differ": 0.5001756944444445,
+  "sd": 0.0036189061086767033
+ },
+ "wrong_key_without_tag": {
+  "trials": 300,
+  "mean_fraction_template_bits_wrong": 0.500053125,
+  "sd": 0.004899752820708061
+ }
+}

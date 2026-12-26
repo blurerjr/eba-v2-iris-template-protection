@@ -1,0 +1,107 @@
+{
+ "dataset": "IrisV1",
+ "images": 756,
+ "eyes": 108,
+ "parameters": {
+  "word_bits": 10,
+  "block_width": 8,
+  "block_step": 4,
+  "codes": 4,
+  "blocks": 240,
+  "filter_bits": 1024,
+  "template_bytes": 30720,
+  "rows": [
+   [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   [
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   [
+    11,
+    13,
+    15,
+    17,
+    19
+   ]
+  ]
+ },
+ "check_unprotected_genuine_mean_all_pairs": 0.30089535754586255,
+ "set_bits_per_block_mean": 4.407666446208113,
+ "empty_block_fraction": 0.2587742504409171,
+ "recognition": {
+  "genuine": 1296,
+  "impostor": 138672,
+  "genuine_mean": 0.9239343117069856,
+  "genuine_sd": 0.03820233850198512,
+  "impostor_mean": 0.9927931591768839,
+  "impostor_sd": 0.004327671721644883,
+  "dprime": 2.532887343672292,
+  "eer": 0.02309045805930541,
+  "eer_threshold": 0.982278,
+  "frr_at_far_1e3": 0.09413580246913578,
+  "frr_at_far_1e4": 0.1651234567901234,
+  "auc": 0.9948502247776795
+ },
+ "recognition_split": {
+  "threshold_from_first_half_of_eyes": 0.981623,
+  "test_far": 0.022624039133473096,
+  "test_frr": 0.029320987654320986
+ },
+ "unlinkability": {
+  "unkeyed_filters_reference": {
+   "dsys": 0.9406289616188294,
+   "mated_mean": 0.919585432695078,
+   "nonmated_mean": 0.9927699458183613
+  },
+  "different_keys_filter_comparison": {
+   "dsys": 0.06308810235384249,
+   "mated_mean": 0.9952155455884754,
+   "nonmated_mean": 0.9957408763165404
+  },
+  "different_keys_set_bit_count_attack": {
+   "dsys": 0.28601112270585316,
+   "mated_mean": 0.17081715104205772,
+   "nonmated_mean": 0.24697758914245257
+  },
+  "stored_records_ciphertext": {
+   "dsys": 0.010838764218798907,
+   "records": 301,
+   "mated_mean": 0.49997991179575024,
+   "nonmated_mean": 0.49999162545477427
+  }
+ },
+ "scheme": {
+  "records": 756,
+  "record_bytes": 30784,
+  "bit_exact_filters_after_decryption": 756,
+  "claims_checked": 300,
+  "scores_equal_to_unkeyed_filters": 300,
+  "wrong_passphrase_rejected": "100/100",
+  "tampered_record_rejected": "100/100",
+  "bulk_check_pbkdf2_iterations": 1000,
+  "pbkdf2_600k_ms": 970.0386909998997,
+  "protect_ms_median_600k": 1003.4385690003091,
+  "verify_ms_median_600k": 1001.9376549998924
+ },
+ "timing": {
+  "unkeyed_transform_ms": 0.27282149703414355,
+  "keyed_transform_ms": 26.575629357938414,
+  "comparison_us": 51.13286095822078
+ }
+}
